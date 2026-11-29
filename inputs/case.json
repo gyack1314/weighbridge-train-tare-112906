@@ -1,0 +1,119 @@
+{
+  "rigs": {
+    "v1": [
+      "T",
+      "P"
+    ],
+    "v2": [
+      "T",
+      "Q"
+    ]
+  },
+  "reports": [
+    {
+      "id": "a",
+      "rig": "v1",
+      "direction": "+",
+      "axles": [
+        2,
+        3
+      ],
+      "weight": 6
+    },
+    {
+      "id": "b",
+      "rig": "v1",
+      "direction": "-",
+      "axles": [
+        3,
+        2
+      ],
+      "weight": 6
+    },
+    {
+      "id": "c",
+      "rig": "v1",
+      "direction": "+",
+      "axles": [
+        4
+      ],
+      "weight": 10
+    },
+    {
+      "id": "d",
+      "rig": "v2",
+      "direction": "+",
+      "axles": [
+        4
+      ],
+      "weight": 11
+    }
+  ],
+  "tows": {
+    "T": {
+      "tare": 2
+    },
+    "P": {
+      "tare": 3
+    },
+    "Q": {
+      "tare": null
+    }
+  },
+  "lane": {
+    "maxWithGross": 16
+  },
+  "events": [
+    [
+      "pair",
+      "v1",
+      "a",
+      "b"
+    ],
+    [
+      "pair",
+      "v1",
+      "a",
+      "c"
+    ],
+    [
+      "couple",
+      "v2"
+    ],
+    [
+      "request",
+      "v2"
+    ],
+    [
+      "presentTare",
+      "Q",
+      4
+    ],
+    [
+      "lookup",
+      "v1"
+    ]
+  ],
+  "spacing": {
+    "front": [
+      2,
+      3
+    ],
+    "rear": [
+      4
+    ]
+  },
+  "controls": {
+    "turnBack": [
+      "a",
+      "b"
+    ],
+    "differentAxle": [
+      "a",
+      "c"
+    ],
+    "unmeasuredAfterCouple": [
+      "rear"
+    ]
+  }
+}

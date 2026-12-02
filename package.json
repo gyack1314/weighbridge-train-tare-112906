@@ -6,7 +6,23 @@
   "engines": {
     "node": "22.x"
   },
+  "bin": {
+    "weighbridge": "./cli.mjs"
+  },
+  "main": "./index.mjs",
+  "exports": {
+    ".": "./index.mjs",
+    "./src/*": "./src/*.mjs",
+    "./package.json": "./package.json"
+  },
   "scripts": {
-    "test": "node --test"
-  }
+    "test": "node --test",
+    "start": "node cli.mjs serve",
+    "check:inputs": "node inspect-inputs.mjs",
+    "analyze": "node cli.mjs analyze inputs/case.json",
+    "replay": "node cli.mjs replay inputs/case.json",
+    "demo": "node cli.mjs demo",
+    "serve": "node cli.mjs serve"
+  },
+  "license": "UNLICENSED"
 }
